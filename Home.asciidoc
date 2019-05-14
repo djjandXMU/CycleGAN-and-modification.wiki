@@ -1,0 +1,1 @@
+这篇文章源代码来自Unpaired Image-to-Image Translation Using Cycle-Consistent Adversarial Networks(https://github.com/junyanz/CycleGAN)论文，笔者仅仅是在此基础上实现另一篇文章(Emerging From Water: Underwater Image Color Correction Based on Weakly Supervised Color Transfer)的功能，如果您有什么问题，请直接联系我 2712316242@qq.com
